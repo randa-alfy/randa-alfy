@@ -1,165 +1,368 @@
-<div align="center">
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-# Hi 👋, I'm Randa Alfie
+    <title>Randa Alfy | Frontend Developer</title>
 
-### 🎓 Artificial Intelligence Student | AI Department
+    <link rel="stylesheet" href="style.css">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
 
-<br>
+<body>
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/>
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Randa<span>.</span></a>
 
-<br><br>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-### 🤖 About Me
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
 
-I'm **Randa Alfie**, an Artificial Intelligence student passionate about
-**Programming, Machine Learning, Computer Vision, and Software Development**.
 
-I'm continuously learning new technologies and building projects to improve my programming and AI skills.
+    <!-- Hero -->
+    <section class="hero" id="home">
 
----
+        <div class="hero-content fade-in">
 
-## 🚀 Tools & Technologies I Use
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat\&logo=python\&logoColor=darkgreen)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat\&logo=c%2B%2B\&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat\&logo=c\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat\&logo=java\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat\&logo=postgresql\&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat\&logo=css3\&logoColor=white)
+            <h1>
+                Hi, I'm <span>Randa Alfy</span>
+            </h1>
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat\&logo=scikit-learn\&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat\&logo=opencv\&logoColor=white)
+            <h2>Frontend Developer</h2>
 
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat\&logo=jupyter\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E44C30?style=flat\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=flat\&logo=visual-studio-code\&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat\&logo=oracle\&logoColor=white)
+            <p class="hero-text">
+                I create modern, responsive and user-friendly websites
+                using HTML, CSS and JavaScript.
+            </p>
 
----
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
 
-```python
-class AboutMe:
+        </div>
 
-    def __init__(self):
-        self.name = "Randa Alfie"
-        self.education = "Artificial Intelligence Student"
-        self.department = "AI Department"
+        <div class="hero-shape"></div>
 
-        self.languages = [
-            "Python",
-            "C++",
-            "C",
-            "Java",
-            "SQL"
-        ]
+    </section>
 
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Computer Vision",
-            "Data Analysis",
-            "Object-Oriented Programming"
-        ]
 
-        self.tools = [
-            "Jupyter Notebook",
-            "OpenCV",
-            "Scikit-Learn",
-            "NumPy",
-            "Pandas",
-            "Git",
-            "GitHub",
-            "VS Code"
-        ]
+    <!-- About -->
+    <section class="section about" id="about">
+
+        <div class="section-title fade-in">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-container">
+
+            <div class="about-image fade-in">
+                <div class="profile-card">
+                    <div class="profile-icon">RA</div>
+                </div>
+            </div>
+
+            <div class="about-content fade-in">
+
+                <h3>I'm Randa Alfy</h3>
+
+                <p>
+                    I am a passionate Frontend Developer interested in
+                    creating clean, modern and responsive websites.
+                </p>
+
+                <p>
+                    I enjoy turning ideas into interactive web experiences
+                    and continuously improving my skills in web development.
+                </p>
+
+                <p>
+                    My goal is to build websites that look beautiful,
+                    work smoothly and provide a great user experience.
+                </p>
+
+                <a href="#contact" class="btn primary-btn">
+                    Let's Talk
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+
+        <div class="section-title fade-in">
+            <p>MY EXPERTISE</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">HTML</div>
+                <h3>HTML</h3>
+                <p>Building structured and semantic web pages.</p>
+            </div>
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">CSS</div>
+                <h3>CSS</h3>
+                <p>Creating modern layouts, animations and designs.</p>
+            </div>
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">JS</div>
+                <h3>JavaScript</h3>
+                <p>Adding interaction and dynamic functionality.</p>
+            </div>
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">B</div>
+                <h3>Bootstrap</h3>
+                <p>Building responsive interfaces quickly.</p>
+            </div>
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">R</div>
+                <h3>Responsive Design</h3>
+                <p>Designing websites for all screen sizes.</p>
+            </div>
+
+            <div class="skill-card fade-in">
+                <div class="skill-icon">GH</div>
+                <h3>GitHub</h3>
+                <p>Managing and publishing web projects.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+
+        <div class="section-title fade-in">
+            <p>MY WORK</p>
+            <h2>My <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-container">
+
+            <article class="project-card fade-in">
+
+                <div class="project-image project-one">
+                    <div class="project-overlay">
+                        <span>Frontend Project</span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <h3>Modern Landing Page</h3>
+
+                    <p>
+                        A modern responsive landing page designed using
+                        HTML, CSS and JavaScript with smooth animations.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="project-card fade-in">
+
+                <div class="project-image project-two">
+                    <div class="project-overlay">
+                        <span>Responsive Design</span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <h3>Responsive Website</h3>
+
+                    <p>
+                        A fully responsive website that adapts smoothly
+                        to mobile, tablet and desktop screens.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <article class="project-card fade-in">
+
+                <div class="project-image project-three">
+                    <div class="project-overlay">
+                        <span>JavaScript Project</span>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <h3>Interactive Web App</h3>
+
+                    <p>
+                        An interactive frontend project using JavaScript
+                        to create dynamic user interactions.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+
+        <div class="section-title fade-in">
+            <p>GET IN TOUCH</p>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info fade-in">
+
+                <h3>Let's work together</h3>
+
+                <p>
+                    Have a project idea or want to get in touch?
+                    Feel free to contact me.
+                </p>
+
+                <div class="contact-item">
+                    <span>✉</span>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:randaalfie@gmail.com">
+                            randaalfie@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>☎</span>
+                    <div>
+                        <h4>Phone</h4>
+                        <a href="tel:01275294508">
+                            01275294508
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>in</span>
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <a href="#" target="_blank">
+                            LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <span>GH</span>
+                    <div>
+                        <h4>GitHub</h4>
+                        <a href="#" target="_blank">
+                            GitHub Profile
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <form class="contact-form fade-in" id="contactForm">
+
+                <input
+                    type="text"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    placeholder="Your Message"
+                    rows="6"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn primary-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <p>
+            © 2026 Randa Alfy. All Rights Reserved.
+        </p>
+
+        <p>
+            Designed & Built by <span>Randa Alfy</span>
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
 ```
 
----
-
-### 🧠 Currently Learning
-
-* 🤖 Artificial Intelligence & Machine Learning
-* 📊 Data Analysis & Data Preprocessing
-* 👁️ Computer Vision using OpenCV
-* 🐍 Python Programming
-* 💻 C++ & Object-Oriented Programming
-* 🗄️ SQL & Database Systems
-
----
-
-### 💻 Projects & Practice
-
-🔹 **Customer Churn Prediction**
-Data preprocessing, feature transformation, handling outliers and imbalanced data, and feature selection.
-
-🔹 **Computer Vision Projects**
-Image processing using OpenCV including noise removal, filtering, thresholding, edge detection, and morphological operations.
-
-🔹 **Airline Ticket Reservation System**
-Object-Oriented Programming project using classes such as Flight, Passenger, Booking, and Payment.
-
-🔹 **Supermarket Management System**
-C++ OOP project implementing products, customers, employees, shopping carts, searching, updating, adding, and deleting operations.
-
-🔹 **Numerical Methods**
-Python implementation of the Newton-Raphson method for finding roots of equations.
-
----
-
-### 🌱 What I'm Working On
-
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif" width="25"/>
-
-I'm currently improving my skills in **Artificial Intelligence, Machine Learning, Computer Vision, and Data Analysis** while building academic and personal projects.
-
----
-
-### 💡 Ask Me About
-
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="25"/>
-
-**Python • C++ • AI • Machine Learning • Computer Vision • OOP • Data Analysis**
-
----
-
-<div align="center">
-
-## 📊 GitHub Stats
-
-<a href="https://github.com/RandaAlfie">
-
-<img src="https://github-readme-stats.vercel.app/api?username=RandaAlfie&show_icons=true&theme=tokyonight" width="48%">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RandaAlfie&layout=compact&theme=tokyonight" width="48%">
-
-</a>
-
-<br><br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RandaAlfie&theme=tokyonight" width="60%">
-
----
-
-### 💻 Code Cycle
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Debugging"/>
-
-     
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="Working"/>
-
-     
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="It works"/>
-
-<br>
-
-**Code → Debug → Learn → Build → Repeat 🔄**
-
-</div>
